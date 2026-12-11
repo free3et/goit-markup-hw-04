@@ -1,0 +1,55 @@
+.page-header {
+    border-bottom: 1px solid var(--indigo-100);
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+}
+
+.header-logo {
+    color: var(--navy-900);
+    padding: 24px 0;
+    margin-right: 76px;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-link {
+    padding: 24px 0;
+    display: block;
+    font-weight: 500;
+    color: var(--navy-900);
+}
+
+.contacts {
+    font-style: normal;
+    margin-left: auto;
+}
+
+.contacts-list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.contacts-link {
+    color: var(--gray-700);
+    display: block;
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.contacts-link:hover,
+.contacts-link:focus {
+    color: var(--indigo-600);
+}

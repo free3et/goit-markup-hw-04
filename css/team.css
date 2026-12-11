@@ -1,0 +1,21 @@
+.team {
+    background-color: var(--indigo-50);
+}
+
+.team-list {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    justify-content: center;
+}
+
+.team-item {
+    background-color: var(--white);
+    border-radius: 0 0 4px 4px;
+    flex-basis: calc((100% - 72px) / 4);
+}
+
+.team-item-description {
+    padding: 32px 16px;
+    text-align: center;
+}
