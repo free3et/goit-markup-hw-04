@@ -95,6 +95,7 @@ img {
 /* vertical gap below an item title */
 .item-title {
     margin-bottom: 8px;
+    margin-top: 8px;
 }
 
 .logo {
