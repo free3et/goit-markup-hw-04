@@ -1,11 +1,12 @@
-# goit-markup-hw-03
+# goit-markup-hw-04
 
-Верстка та оформлення макета WebStudio за допомогою CSS
+Верстка макета WebStudio: SVG-спрайт іконок, фон із градієнтом, ефекти
+`hover`/`focus` та плавні переходи.
 
 ## Структура проєкту
 
 ```
-goit-markup-hw-03/
+goit-markup-hw-04/
 ├── css/
 │   ├── common.css
 │   ├── features.css
@@ -16,18 +17,20 @@ goit-markup-hw-03/
 │   ├── portfolio.css
 │   └── team.css
 ├── images/
-│   ├── portfolio-1.jpg
-│   ├── portfolio-2.jpg
-│   ├── portfolio-3.jpg
-│   ├── portfolio-4.jpg
-│   ├── portfolio-5.jpg
-│   ├── portfolio-6.jpg
-│   ├── team-1.jpg
-│   ├── team-2.jpg
-│   ├── team-3.jpg
-│   └── team-4.jpg
+│   ├── hero-bg.jpg
+│   ├── icons.svg
+│   ├── portfolio-1.jpg … portfolio-6.jpg
+│   └── team-1.jpg … team-4.jpg
 ├── .gitignore
 ├── .prettierrc.json
 ├── index.html
 └── README.md
+```
+
+## Запуск і форматування
+
+Відкрийте `index.html` через Live Server. Форматування коду:
+
+```
+npx prettier --write .
 ```
